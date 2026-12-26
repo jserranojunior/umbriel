@@ -1,0 +1,92 @@
+[keybinds]
+
+# Applications and session
+"Mod+Alt+T" = { action = "spawn kitty", repeat = false }
+"Mod+D" = "spawn noctalia msg panel-toggle launcher"
+"Mod+Q" = { action = "window-close", repeat = false }
+"Mod+Escape" = "session-quit"
+"Mod+Shift+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
+"Mod+S" = { action = "spawn noctalia msg panel-toggle control-center", repeat = false }
+"Mod+I" = { action = "spawn noctalia msg panel-toggle session", repeat = false }
+
+# Screenshots
+"Mod+X" = { action = "spawn noctalia msg screenshot-fullscreen", repeat = false }
+"Mod+Shift+X" = { action = "spawn noctalia msg screenshot-region", repeat = false }
+
+# Volume
+"Mod+Shift+Equal" = { action = "spawn wpctl set-volume -l 1.0 @DEFAULT_AUDIO_SINK@ 1%+" }
+"Mod+Shift+Minus" = { action = "spawn wpctl set-volume @DEFAULT_AUDIO_SINK@ 1%-" }
+"XF86AudioRaiseVolume" = { action = "spawn wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%+", allow_when_locked = true }
+"XF86AudioLowerVolume" = { action = "spawn wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-", allow_when_locked = true }
+"XF86AudioMute" = { action = "spawn wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle", allow_when_locked = true, repeat = false }
+
+# Apps
+"Mod+Alt+C" = { action = "spawn sh -c \"notify-send 'VS Code' 'Abrindo o Visual Studio Code...' & flatpak run com.visualstudio.code\"", repeat = false }
+"Mod+Alt+S" = { action = "spawn sh -c \"notify-send 'Steam' 'Iniciando a Steam...' & steam\"", repeat = false }
+"Mod+Alt+N" = { action = "spawn sh -c \"notify-send 'microsoft-edge-stable' 'Abrindo o navegador...' & microsoft-edge-stable\"", repeat = false }
+"Mod+Alt+L" = { action = "spawn sh -c \"notify-send 'luciole' 'Abrindo o gerenciador de arquivos...' & luciole\"", repeat = false }
+"Mod+Alt+D" = { action = "spawn sh -c \"notify-send 'Discord' 'Iniciando o Discord...' & discord\"", repeat = false }
+
+# Focus and movement (60% sem setas)
+"Mod+H" = "window-focus-left"
+"Mod+K" = "window-focus-down"
+"Mod+L" = "window-focus-up"
+"Mod+J" = "window-focus-right"
+"Mod+F1" = "window-focus-next"
+"Mod+Shift+H" = "column-move-left"
+"Mod+Shift+J" = "window-move-down"
+"Mod+Shift+K" = "window-move-up"
+"Mod+Shift+L" = "column-move-right"
+
+# Window state and layout
+"Mod+T" = { action = "window-toggle-floating", repeat = false }
+"Mod+Shift+T" = { action = "window-focus-switch-floating", repeat = false }
+"Mod+P" = { action = "window-toggle-pinned", repeat = false }
+"Mod+M" = { action = "window-toggle-maximize-to-edges", repeat = false }
+"Mod+F" = { action = "window-toggle-fullscreen", repeat = false }
+"Mod+Ctrl+F" = { action = "window-toggle-maximize", repeat = false }
+"Mod+Alt+F" = { action = "window-toggle-windowed-fullscreen", repeat = false }
+"Mod+R" = "window-cycle-primary-extent"
+"Mod+Shift+R" = "window-cycle-primary-extent-back"
+"Mod+Minus" = "window-modify-primary-extent -0.02"
+"Mod+Equal" = "window-modify-primary-extent +0.02"
+"Mod+Ctrl+Minus" = "window-modify-secondary-extent -0.02"
+"Mod+Ctrl+Equal" = "window-modify-secondary-extent +0.02"
+"Mod+Comma" = "window-consume-left"
+"Mod+Period" = "window-consume-right"
+"Mod+Ctrl+Comma" = "window-consume-from-left"
+"Mod+Ctrl+Period" = "window-consume-from-right"
+"Mod+W" = { action = "column-toggle-tabbed", repeat = false }
+"Mod+Alt+Right" = "column-focus-tab-next"
+"Mod+Alt+Left" = "column-focus-tab-previous"
+"Mod+WheelUp" = "window-focus-left"
+"Mod+WheelDown" = "window-focus-right"
+"Mod+Ctrl+WheelUp" = "zoom-in"
+"Mod+Ctrl+WheelDown" = "zoom-out"
+"Mod+O" = { action = "overview-toggle", repeat = false }
+
+# Workspaces
+"Mod+1" = "workspace-switch --index 1"
+"Mod+2" = "workspace-switch --index 2"
+"Mod+3" = "workspace-switch --index 3"
+"Mod+4" = "workspace-switch --index 4"
+"Mod+5" = "workspace-switch --index 5"
+"Mod+6" = "workspace-switch --index 6"
+"Mod+7" = "workspace-switch --index 7"
+"Mod+8" = "workspace-switch --index 8"
+"Mod+9" = "workspace-switch --index 9"
+"Mod+Shift+1" = "window-move-to-workspace --index 1"
+"Mod+Shift+2" = "window-move-to-workspace --index 2"
+"Mod+Shift+3" = "window-move-to-workspace --index 3"
+"Mod+Shift+4" = "window-move-to-workspace --index 4"
+"Mod+Shift+5" = "window-move-to-workspace --index 5"
+"Mod+Shift+6" = "window-move-to-workspace --index 6"
+"Mod+Shift+7" = "window-move-to-workspace --index 7"
+"Mod+Shift+8" = "window-move-to-workspace --index 8"
+"Mod+Shift+9" = "window-move-to-workspace --index 9"
+
+# Scratchpad
+"Mod+Shift+Space" = { action = "window-move-to-scratchpad", repeat = false }
+"Mod+Space" = "scratchpad-toggle"
+"Mod+Ctrl+Space" = { action = "window-restore-from-scratchpad", repeat = false }
+"Mod+Tab" = "scratchpad-focus-next"

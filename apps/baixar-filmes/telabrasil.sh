@@ -1,0 +1,1 @@
+yt-dlp --cookies-from-browser brave:~/.var/app/com.brave.Browser/config/BraveSoftware/Brave-Browser/Default   "https://cdn.telabrasil.cultura.gov.br/streams/YPFNmNeX5oqdwGjGwBzHUk/stream-fullhd.m3u8"   -o "Deus_e_o_Diabo_na_Terra_do_Sol.mp4"

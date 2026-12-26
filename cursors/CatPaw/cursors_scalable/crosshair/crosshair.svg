@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+<defs><filter id="sh" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation=".7"/></filter></defs>
+<g opacity=".3" filter="url(#sh)"><g transform="translate(.4 1)" fill="#000" stroke="#000" stroke-linejoin="round"></g></g>
+<g transform="matrix(1.0000 0.0000 0.0000 1.0000 0.0000 0.0000)" fill="none" stroke="#232629" stroke-width="3.600" stroke-linecap="round" stroke-linejoin="round" ><path d="M16,4.5 V12.5 M16,19.5 V27.5 M4.5,16 H12.5 M19.5,16 H27.5"/></g>
+<g transform="matrix(1.0000 0.0000 0.0000 1.0000 0.0000 0.0000)" fill="none" stroke="#ffffff" stroke-width="1.400" stroke-linecap="round" stroke-linejoin="round" ><path d="M16,4.5 V12.5 M16,19.5 V27.5 M4.5,16 H12.5 M19.5,16 H27.5"/></g>
+<g transform="matrix(1.0000 0.0000 0.0000 1.0000 0.0000 0.0000)" fill="#232629" ><circle cx="16" cy="16" r="1"/></g>
+<g transform="matrix(0.4200 0.0000 0.0000 0.4200 24.0000 24.2000)" fill="#e07a95" ><ellipse cx="-2.35" cy="-3.65" rx="1.5" ry="1.85" transform="rotate(-6 -2.35 -3.65)"/><ellipse cx="2.35" cy="-3.65" rx="1.5" ry="1.85" transform="rotate(6 2.35 -3.65)"/><ellipse cx="-5.6" cy="-0.25" rx="1.25" ry="1.6" transform="rotate(-30 -5.6 -0.25)"/><ellipse cx="5.6" cy="-0.25" rx="1.25" ry="1.6" transform="rotate(30 5.6 -0.25)"/><path d="M-3.5,5.6 C-3.9,3.0 -1.8,1.3 0,1.3 C1.8,1.3 3.9,3.0 3.5,5.6 C3.3,7.1 2.0,7.3 1.2,6.8 C0.6,6.4 -0.6,6.4 -1.2,6.8 C-2.0,7.3 -3.3,7.1 -3.5,5.6 Z"/></g>
+</svg>

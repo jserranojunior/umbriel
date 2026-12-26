@@ -1,0 +1,9 @@
+[input.cursor]
+theme = "Bibata-Modern-Ice"
+size = 25
+
+[input.keyboard]
+numlock_toggle = true
+
+[input.focus]
+follows_mouse = "sloppy"

@@ -1,0 +1,34 @@
+# Umbriel main configuration entrypoint
+# Validate after edits: `umbriel config validate`
+
+[include]
+files = [
+  "conf.d/appearance.toml",
+  "conf.d/input.toml",
+  "conf.d/keybinds.toml",
+  "conf.d/layout.toml",
+  "conf.d/rules.toml",
+]
+
+[include.optional]
+files = [
+  "conf.d/local.toml",
+]
+
+[general]
+autostart = [
+  "dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP",
+  "systemctl --user import-environment WAYLAND_DISPLAY XDG_CURRENT_DESKTOP",
+  "/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1",
+  "noctalia",
+]
+
+[output.DP-3]
+mode = "3440x1440@159.962"
+position = [0, 0]
+scale = 1.0
+vrr = "disabled"
+hdr = "off"
+sdr_transfer = "gamma22"
+color_profile = "edid"
+sdr_gamut = "srgb"
