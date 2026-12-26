@@ -41,3 +41,12 @@ blur_popups = true
 [[layer_rule]]
 match.namespace = "^noctalia-(notification|dock|panel|attached-panel|osd)$"
 blur_optimized = false
+
+[[window_rule]]
+match.app_id = "^kitty$"
+default_floating = true
+default_floating_size_px = { width = 960, height = 600 }
+
+[[window_rule]]
+border_color_focused = "#44083a"
+border_color_unfocused = "#333333FF"
